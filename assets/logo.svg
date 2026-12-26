@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Explainer Video Posts Drive">
+  <defs>
+    <linearGradient id="bg" x1="24" y1="24" x2="232" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="play" x1="96" y1="78" x2="184" y2="162" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <!-- 10% transparent padding around a crisp rounded card -->
+  <rect x="24" y="24" width="208" height="208" rx="44" fill="url(#bg)"/>
+  <!-- Folder tab silhouette -->
+  <path d="M56 76 C56 68 62 62 70 62 L106 62 L120 76 L186 76 C194 76 200 82 200 90 L200 176 C200 184 194 190 186 190 L70 190 C62 190 56 184 56 176 Z" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="4"/>
+  <!-- Play triangle -->
+  <path d="M104 98 L166 132 L104 166 Z" fill="url(#play)" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Audio narration wave bars -->
+  <rect x="72" y="122" width="8" height="20" rx="4" fill="#E0F2FE"/>
+  <rect x="86" y="110" width="8" height="44" rx="4" fill="#BAE6FD"/>
+  <rect x="176" y="116" width="8" height="32" rx="4" fill="#BAE6FD"/>
+</svg>

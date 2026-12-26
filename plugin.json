@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "explainer-posts-drive",
+  "displayName": "Explainer Video Posts (Drive)",
+  "version": "1.0.0",
+  "description": "Cria vídeos explicativos narrados com explainer-video-skills e salva cada pedido no Google Drive (04 - Projetos/Pasta de Despejo/Posts) em pastas por data e tema.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Crie um vídeo explicativo a partir desta narração sobre [tema] e salve no Drive",
+    "Transforme este áudio de narração em uma animação estilo whiteboard e salve na pasta de Posts",
+    "Gere um vídeo explicativo com diagrama animado para esta narração e organize no Drive"
+  ],
+  "author": {
+    "name": "Diego A. Figueiredo"
+  },
+  "license": "MIT",
+  "keywords": [
+    "explainer-video",
+    "google-drive",
+    "narration",
+    "remotion",
+    "whiteboard-animation",
+    "diagram-animation",
+    "isometric-animation",
+    "posts"
+  ]
+}
