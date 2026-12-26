@@ -13,9 +13,10 @@ Sempre que o usuário pedir para criar, editar ou salvar um **vídeo explicativo
    - Acione a skill orquestradora `narrated-explainer-drive` junto com a skill visual apropriada do pacote `explainer-video-skills` (`explainer-video`, `whiteboard-animation`, `diagram-animation`, `isometric-animation`, `wrapped-video` ou `repo-launch-video`).
    - Trate a narração fornecida pelo usuário como fonte de verdade do roteiro e dos tempos (`EVENTS` em frames).
 
-3. **Qualidade visual e verificação antes do upload**:
-   - Nunca entregue "apresentação de slides" genérica (fundo azul-escuro com glow neon e texto solto). Mantenha um palco visual contínuo, assunto preenchendo o quadro e legendas sincronizadas (≤ 2 linhas, ≤ 42 caracteres/linha).
-   - Sempre gere stills de revisão (`contact-sheet.png`), inspecione visualmente e valide o `.mp4` com `probe-mp4.sh` antes de subir para o Drive.
+3. **Formato 9:16 e estética Rubber Hose obrigatórios por padrão**:
+   - **Proporção:** sempre gerar em **9:16 vertical (`1080x1920` @ `30 fps`)**, respeitando as safe zones de Reels / Shorts / TikTok (`y: 260..1280` palco principal; `y: 1320..1540` legendas), salvo se o usuário pedir outra proporção explicitamente.
+   - **Traço Rubber Hose (anos 1930):** seguir `skills/narrated-explainer-drive/references/rubber-hose-9x16.md` — fundo papel vintage (`#F4ECD8`), contorno nanquim `#1A1714` espesso e arredondado, braços/pernas em curvas Bézier elásticas sem juntas rígidas, olhos *pie-cut*, luvas brancas, objetos antropomorfizados, *idle bounce* rítmico e *line boil* determinístico. Nunca usar estética genérica de slides escuros com neon/glow.
+   - **Verificação antes do upload:** sempre gerar stills (`contact-sheet.png`), inspecionar visualmente e validar o `.mp4` com `probe-mp4.sh out/<slug>.mp4 1080x1920 30` antes de subir para o Drive.
 
 4. **Organização dos entregáveis na subpasta do pedido**:
    - `01_narracao/` — áudio original, transcrição e legendas (`.srt` e `.vtt`).

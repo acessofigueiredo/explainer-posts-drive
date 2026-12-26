@@ -1,22 +1,26 @@
 # Explainer Video Posts (Drive) — Plugin para Antigravity
 
-Plugin personalizado para o **Google Antigravity** que transforma **narrações enviadas por você** (áudio ou texto) em **vídeos explicativos animados** usando as skills de [`iart-ai/explainer-video-skills`](https://github.com/iart-ai/explainer-video-skills) e salva automaticamente cada pedido no seu **Google Drive** em:
+Plugin personalizado para o **Google Antigravity** que transforma **narrações enviadas por você** (áudio ou texto) em **vídeos explicativos verticais 9:16 (`1080x1920` @ `30 fps`) com traços de desenho Rubber Hose (anos 1930)** usando as skills de [`iart-ai/explainer-video-skills`](https://github.com/iart-ai/explainer-video-skills), salvando automaticamente cada pedido no seu **Google Drive** em:
 
 ```text
 04 - Projetos/Pasta de Despejo/Posts/<YYYY-MM-DD> - <Título do Tema>/
 ├── 01_narracao/            # Áudio original, transcrição e legendas (.srt / .vtt)
 ├── 02_roteiro_storyboard/  # Storyboard cena a cena + timings.json
-├── 03_video_final/         # Vídeo .mp4 validado + contact-sheet.png (+ .gif opcional)
+├── 03_video_final/         # Vídeo .mp4 9:16 validado + contact-sheet.png (+ .gif opcional)
 └── 04_projeto_remotion/    # Projeto Remotion compactado (.tar.gz sem node_modules)
 ```
 
 Pasta raiz configurada: [`Posts`](https://drive.google.com/drive/folders/1p7-NjK31eTTIxHPG1VQwVeGdxHHY3UgE) (`1p7-NjK31eTTIxHPG1VQwVeGdxHHY3UgE`).
 
+### Padrão visual configurado
+- **Formato:** Vertical **9:16 (`1080x1920`, `30 fps`)** com safe zones para Reels, Shorts e TikTok.
+- **Estilo:** **Rubber Hose (anos 1930)** — fundo papel vintage (`#F4ECD8`), contorno nanquim espesso arredondado (`#1A1714`), membros em curvas Bézier elásticas sem articulações rígidas, olhos *pie-cut*, luvas brancas, objetos antropomorfizados, *idle bounce* rítmico e *line boil* determinístico (`skills/narrated-explainer-drive/references/rubber-hose-9x16.md`).
+
 ---
 
 ## O que vem incluído
 
-- **Regra sempre ativa (`rules/AGENTS.md`)**: garante a organização no Google Drive por `YYYY-MM-DD - <Título do Tema>`, a verificação visual antes do envio e o uso das skills de vídeo.
+- **Regra sempre ativa (`rules/AGENTS.md`)**: garante o formato 9:16 Rubber Hose, a organização no Google Drive por `YYYY-MM-DD - <Título do Tema>`, a verificação visual antes do envio e o uso das skills de vídeo.
 - **Agente dedicado (`agents/explainer-video-producer.md`)**: pode ser escolhido diretamente no Antigravity App ou via `agy --agent explainer-video-producer`.
 - **7 Skills integradas (`skills/`)**:
   - `narrated-explainer-drive` — orquestrador principal (narração → timing → produção → verificação → upload no Drive).
